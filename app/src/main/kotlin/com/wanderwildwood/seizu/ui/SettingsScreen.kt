@@ -179,7 +179,7 @@ fun SettingsScreen(
             item {
                 Line(stringResource(R.string.settings_turn), onOff(turnWithPhone)) { onTurnWithPhone(!turnWithPhone) }
             }
-            item {
+            if (DarkMode.ownSwitch(context)) item {
                 Line(stringResource(R.string.settings_dark), onOff(DarkMode.on)) { DarkMode.set(context, !DarkMode.on) }
             }
         }
